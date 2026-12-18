@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "お宝掘削 OFFLINE",
+  "short_name": "お宝掘削",
+  "description": "オフラインで遊べるお宝掘削パズルゲーム",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#193b2c",
+  "theme_color": "#18372a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
